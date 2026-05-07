@@ -1,0 +1,9 @@
+export { buscarCatalogoSchema, buscarCatalogo } from './buscarCatalogo.js';
+export { verProdutoSchema, verProduto } from './verProduto.js';
+export { verificarCarrinhoSchema, verificarCarrinho } from './verificarCarrinho.js';
+export { adicionarAoCarrinhoSchema, adicionarAoCarrinho } from './adicionarAoCarrinho.js';
+export { removerDoCarrinhoSchema, removerDoCarrinho } from './removerDoCarrinho.js';
+export { limparCarrinhoSchema, limparCarrinho } from './limparCarrinho.js';
+export { fecharPedidoSchema, fecharPedido } from './fecharPedido.js';
+export { consultarPedidoSchema, consultarPedido } from './consultarPedido.js';
+export { listarPedidosSchema, listarPedidos } from './listarPedidos.js';

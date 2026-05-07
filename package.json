@@ -1,0 +1,25 @@
+{
+  "name": "shopmind",
+  "version": "1.0.0",
+  "description": "ShopMind - E-commerce Shopping Agent powered by Genkit + OpenAI GPT-4o",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@genkit-ai/compat-oai": "^1.33.0",
+    "@genkit-ai/google-genai": "^1.33.0",
+    "@genkit-ai/googleai": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "genkit": "^1.0.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.5"
+  }
+}
